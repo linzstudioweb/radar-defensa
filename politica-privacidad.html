@@ -3,62 +3,86 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Política de privacidad de Radar Defensa</title>
+<title>Radar Defensa: Política de privacidad</title>
 <meta name="description" content="Qué datos trata la app Radar Defensa y para qué.">
 <link rel="icon" href="icono.png">
 <style>
 :root{color-scheme:dark}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:#00030f;color:#f2f9ff;font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body{margin:0;background:#00030f;color:#f2f9ff;font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
 .pagina{max-width:1120px;margin:0 auto;padding:28px clamp(20px,5vw,56px) 56px}
+.cabeza{position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 28px}
 .marca{display:inline-flex;align-items:center;gap:12px;color:inherit;font-weight:700;text-decoration:none}
 .marca img{width:40px;height:40px;border-radius:9px;display:block}
-h1{font-size:clamp(34px,6vw,54px);line-height:1.08;letter-spacing:-.03em;margin:0 0 18px;font-weight:700;text-wrap:balance}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px}
+@media(max-width:480px){nav{gap:0 12px;font-size:14px}}
+nav a{color:#9cc4ea;text-decoration:none;padding:6px 0}
+nav a:hover,nav a[aria-current]{color:#f2f9ff;box-shadow:inset 0 -2px #00f0ff}
+section{display:none}
+section.si{display:block}
+h1{font-size:clamp(34px,6vw,54px);line-height:1.08;letter-spacing:-.03em;margin:clamp(36px,7vw,72px) 0 18px;font-weight:700;text-wrap:balance}
 h2{font-size:21px;line-height:1.3;letter-spacing:-.01em;margin:44px 0 8px;font-weight:700}
+[lang=ar] h1,[lang=ar] h2,[lang=ko] h1,[lang=ko] h2{letter-spacing:0;line-height:1.35}
 p{margin:0 0 12px;max-width:66ch;color:#cfe4fa}
 a{color:#00f0ff;text-underline-offset:3px}
 a:focus-visible{outline:2px solid #00f0ff;outline-offset:3px;border-radius:2px}
-.dato{border-left:2px solid #008cff;padding-left:18px;margin:22px 0;max-width:66ch}
+.dato{border-inline-start:2px solid #008cff;padding-inline-start:18px;margin:22px 0;max-width:66ch}
 .dato h3{font-size:17px;line-height:1.4;margin:0 0 4px;font-weight:600}
 .dato p{margin:0 0 4px}
-ul{margin:0 0 12px;padding-left:20px;max-width:66ch;color:#cfe4fa}
-li{margin:4px 0}
+ul,ol{margin:0 0 12px;padding-inline-start:22px;max-width:66ch;color:#cfe4fa}
+li{margin:6px 0}
+b{color:#f2f9ff;font-weight:600}
 .nota{color:#9cc4ea;font-size:15px}
 footer{border-top:1px solid #0d3f82;margin-top:56px;padding-top:20px}
 footer p{color:#9cc4ea;font-size:15px}
 </style>
+<noscript><style>section{display:block}</style></noscript>
 </head>
 <body>
 <div class="pagina">
+<div class="cabeza">
 <a class="marca" href="index.html"><img src="icono.png" alt="" width="40" height="40">Radar Defensa</a>
-<main>
-<h1 style="margin-top:44px">Política de privacidad</h1>
-<p class="nota">Versión del 23 de diciembre de 2026</p>
+<nav aria-label="Idioma / Language"><a href="#es" lang="es">Español</a><a href="#en" lang="en">English</a><a href="#fr" lang="fr">Français</a><a href="#de" lang="de">Deutsch</a><a href="#ko" lang="ko">한국어</a><a href="#ar" lang="ar">العربية</a></nav>
+</div>
+<section lang="es" dir="ltr" data-titulo="Radar Defensa: Política de privacidad" class="si">
+<h1>Política de privacidad</h1>
+<p class="nota">Versión del 27 de diciembre de 2026.</p>
 <ul>
-<li>No hay cuentas ni registro, y no te pedimos ningún dato.</li>
+<li>Puedes usar la app sin cuenta y sin darnos ningún dato.</li>
+<li>Si creas una cuenta, guardamos tu correo, tu idioma y tu lista hasta que la borres.</li>
 <li>No hay publicidad ni herramientas de seguimiento.</li>
-<li>El servidor no guarda qué países, empresas o noticias consultas.</li>
+<li>El servidor no guarda qué países, empresas o noticias consultas. Solo guarda lo que añades a tu lista, si tienes cuenta.</li>
 </ul>
 <h2>Quién es el responsable</h2>
 <p>El responsable del tratamiento de los datos en la app Radar Defensa es Linz Studio Web, nombre comercial de Javier Linzoain Pedraza, que la desarrolla y publica como particular.</p>
-<p>Para cualquier cuestión sobre privacidad escribe a <a href="mailto:linzstudioweb@gmail.com">linzstudioweb@gmail.com</a>.</p>
+<p>Para cualquier cuestión sobre privacidad escribe a <a href="mailto:linzstudioweb@gmail.com" dir="ltr">linzstudioweb@gmail.com</a>.</p>
 <h2>Qué datos se tratan</h2>
-<p>La app funciona sin saber quién eres. Al conectarse a internet, estos servicios reciben datos técnicos:</p>
+<p>Sin cuenta, la app funciona sin saber quién eres. Con cuenta, guardamos lo necesario para que entres y tengas tu lista en todos tus dispositivos. Estos son los datos y quién los trata:</p>
+<div class="dato">
+<h3>Nosotros, si creas una cuenta</h3>
+<p>Tu correo electrónico, el idioma de la app, lo que guardas en tu lista y, de cada inicio de sesión, la fecha, la dirección IP y el tipo de dispositivo.</p>
+<p>Sirve para que entres en tu cuenta y tengas tu lista en todos tus dispositivos. Plazo: hasta que borres la cuenta.</p>
+</div>
+<div class="dato">
+<h3>Resend o Google (Gmail), según con cuál enviemos los códigos para entrar</h3>
+<p>Tu correo electrónico y el mensaje con el código.</p>
+<p>Sirve para que te llegue el código. Plazo: un máximo de 30 días.</p>
+</div>
 <div class="dato">
 <h3>Supabase, que aloja nuestro servidor en París</h3>
-<p>Tu dirección IP, la fecha y la hora de cada conexión y datos técnicos de la app.</p>
-<p>Sirve para enviarte noticias y contratos y proteger el servicio. Plazo: un máximo de 30 días.</p>
+<p>Las cuentas y las listas, y de cada conexión, tu dirección IP, la fecha, la hora y datos técnicos de la app.</p>
+<p>Sirve para enviarte noticias y contratos, guardar tu lista y proteger el servicio. Plazo: un máximo de 30 días para los datos de conexión.</p>
 </div>
 <div class="dato">
 <h3>Expo (650 Industries, Inc.), que reparte las mejoras de la app</h3>
 <p>Un identificador aleatorio de la instalación, tu dirección IP, el sistema del móvil y la versión de la app. Si una mejora falla, también el error.</p>
-<p>Sirve para saber si hay una versión nueva y si se ha instalado bien. Plazo: el que fija <a href="https://expo.dev/privacy">Expo en su política de privacidad</a>.</p>
+<p>Sirve para saber si hay una versión nueva y si se ha instalado bien. Plazo: el que fija Expo en su política de privacidad.</p>
 </div>
 <div class="dato">
 <h3>Wikimedia Foundation, cuando una noticia lleva una foto de Wikimedia Commons</h3>
 <p>Tu dirección IP y qué foto se descarga.</p>
-<p>Sirve para mostrarte la foto. Plazo: el que fija <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy/es">Wikimedia en su política de privacidad</a>.</p>
+<p>Sirve para mostrarte la foto. Plazo: el que fija Wikimedia en su política de privacidad.</p>
 </div>
 <div class="dato">
 <h3>Nosotros, si nos escribes</h3>
@@ -66,22 +90,357 @@ footer p{color:#9cc4ea;font-size:15px}
 <p>Sirve para responderte. Plazo: el tiempo necesario para atenderte.</p>
 </div>
 <h2>Qué se guarda en tu móvil</h2>
-<p>Una copia de las últimas noticias y contratos, para que la app abra al momento y funcione sin conexión. Se borra al desinstalarla. La app no accede a tu ubicación, contactos, fotos, cámara ni micrófono.</p>
+<p>Tu lista, el idioma y una copia de las últimas noticias y contratos, para que la app abra al momento y funcione sin conexión. Si entras en tu cuenta, también la sesión, cifrada. Al cerrar la sesión se borran del móvil la sesión y la lista de esa cuenta.</p>
+<p>Todo se borra al desinstalar la app. En el iPhone, el sistema puede conservar la sesión cifrada; si vuelves a instalar la app, se borra entonces. La app no accede a tu ubicación, contactos, fotos, cámara ni micrófono.</p>
+<h2>Cómo borrar tu cuenta</h2>
+<p>En la app, abre «Más», entra en «Tu cuenta» y toca «Borrar cuenta». En ese momento se borran del servidor tu correo, tu lista y tus sesiones. Pueden quedar en copias de seguridad durante un máximo de 30 días.</p>
+<p>Si no puedes entrar en la app, escribe a <a href="mailto:linzstudioweb@gmail.com" dir="ltr">linzstudioweb@gmail.com</a> desde el correo de la cuenta y la borraremos en un máximo de 30 días.</p>
 <h2>Enlaces a otras páginas</h2>
 <p>Al abrir la fuente de una noticia o un registro oficial entras en su página, que tiene su propia política de privacidad.</p>
 <h2>Base legal y transferencias</h2>
-<p>Tratamos estos datos por interés legítimo en que la app funcione, esté al día y sea segura, y en responder a quien nos escribe (artículo 6.1.f del RGPD). No los usamos para crear perfiles ni los vendemos.</p>
-<p>Supabase y Expo trabajan por encargo nuestro. Si tratan algún dato fuera del Espacio Económico Europeo, lo hacen con las garantías que exige el RGPD, como las cláusulas contractuales tipo de la Comisión Europea.</p>
+<p>Tratamos los datos de tu cuenta para darte el servicio que pides al crearla (artículo 6.1.b del RGPD). Los demás, por interés legítimo en que la app funcione, esté al día y sea segura, y en responder a quien nos escribe (artículo 6.1.f). No los usamos para crear perfiles ni los vendemos.</p>
+<p>Si alguno de los servicios que hemos nombrado trata datos fuera del Espacio Económico Europeo, lo hace con las garantías que exige el RGPD, como una decisión de adecuación o las cláusulas contractuales tipo de la Comisión Europea.</p>
 <h2>Tus derechos</h2>
-<p>Puedes pedirnos acceder a tus datos, corregirlos, borrarlos, limitar su uso u oponerte a él. Escribe a <a href="mailto:linzstudioweb@gmail.com">linzstudioweb@gmail.com</a> y te responderemos en un mes como máximo. Como no hay cuentas, es posible que no podamos saber qué conexiones son tuyas.</p>
+<p>Puedes pedirnos acceder a tus datos, recibir una copia, corregirlos, borrarlos, limitar su uso u oponerte a él. Escribe a <a href="mailto:linzstudioweb@gmail.com" dir="ltr">linzstudioweb@gmail.com</a> y te responderemos en un mes como máximo. Si no tienes cuenta, es posible que no podamos saber qué conexiones son tuyas.</p>
 <p>Si crees que no hemos atendido bien tu petición, puedes reclamar ante la Agencia Española de Protección de Datos, en <a href="https://www.aepd.es">www.aepd.es</a>.</p>
 <h2>Edad y cambios</h2>
 <p>La app está pensada para adultos.</p>
 <p>Si cambiamos esta política, publicaremos aquí la versión nueva con su fecha. Si el cambio es importante, avisaremos en la app.</p>
-</main>
-<footer>
-<p>Radar Defensa es una app privada e independiente de Linz Studio Web. No representa a ningún gobierno ni organismo público, ni tiene relación con ellos.</p>
-</footer>
+<p><a href="https://expo.dev/privacy">Expo</a>, <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia</a>, <a href="https://supabase.com/privacy">Supabase</a>, <a href="https://resend.com/legal/privacy-policy">Resend</a>, <a href="https://policies.google.com/privacy">Google</a></p>
+<footer><p>Radar Defensa es una app privada e independiente de Linz Studio Web. No representa a ningún gobierno ni organismo público, ni tiene relación con ellos.</p></footer>
+</section>
+<section lang="en" dir="ltr" data-titulo="Radar Defensa: Privacy policy">
+<h1>Privacy policy</h1>
+<p class="nota">Version of 27 December 2026.</p>
+<ul>
+<li>You can use the app without an account and without giving us any data.</li>
+<li>If you create an account, we keep your email, your language and your list until you delete it.</li>
+<li>There are no ads and no tracking tools.</li>
+<li>The server does not record which countries, companies or news you look at. It only keeps what you add to your list, if you have an account.</li>
+</ul>
+<h2>Who is responsible</h2>
+<p>The data controller for the Radar Defensa app is Linz Studio Web, the trade name of Javier Linzoain Pedraza, who develops and publishes it as an individual.</p>
+<p>For any privacy question, write to <a href="mailto:linzstudioweb@gmail.com" dir="ltr">linzstudioweb@gmail.com</a>.</p>
+<h2>What data is processed</h2>
+<p>Without an account, the app works without knowing who you are. With one, we keep what is needed for you to sign in and have your list on all your devices. This is the data and who processes it:</p>
+<div class="dato">
+<h3>Us, if you create an account</h3>
+<p>Your email address, the app’s language, what you save in your list and, for each sign-in, the date, the IP address and the type of device.</p>
+<p>It lets you sign in and have your list on all your devices. Kept for: until you delete the account.</p>
 </div>
+<div class="dato">
+<h3>Resend or Google (Gmail), depending on which one we use to send sign-in codes</h3>
+<p>Your email address and the message with the code.</p>
+<p>It is needed to deliver the code to you. Kept for: 30 days at most.</p>
+</div>
+<div class="dato">
+<h3>Supabase, which hosts our server in Paris</h3>
+<p>Accounts and lists and, for each connection, your IP address, the date, the time and technical data about the app.</p>
+<p>It is used to send you news and contracts, store your list and protect the service. Kept for: 30 days at most for connection data.</p>
+</div>
+<div class="dato">
+<h3>Expo (650 Industries, Inc.), which delivers app improvements</h3>
+<p>A random identifier for the installation, your IP address, your phone’s system and the app version. If an improvement fails, also the error.</p>
+<p>It shows whether there is a new version and whether it installed correctly. Kept for: as set by Expo in its privacy policy.</p>
+</div>
+<div class="dato">
+<h3>Wikimedia Foundation, when a news item has a photo from Wikimedia Commons</h3>
+<p>Your IP address and which photo is downloaded.</p>
+<p>It is needed to show you the photo. Kept for: as set by Wikimedia in its privacy policy.</p>
+</div>
+<div class="dato">
+<h3>Us, if you write to us</h3>
+<p>Your email and whatever you tell us.</p>
+<p>It is used to reply to you. Kept for: as long as needed to deal with your message.</p>
+</div>
+<h2>What is stored on your phone</h2>
+<p>Your list, the language and a copy of the latest news and contracts, so that the app opens instantly and works offline. If you sign in, also your session, encrypted. When you sign out, the session and that account’s list are deleted from the phone.</p>
+<p>Everything is deleted when you uninstall the app. On iPhone, the system may keep the encrypted session; if you install the app again, it is deleted then. The app does not access your location, contacts, photos, camera or microphone.</p>
+<h2>How to delete your account</h2>
+<p>In the app, open “More”, go to “Your account” and tap “Delete account”. Your email, your list and your sessions are deleted from the server right away. They may remain in backups for up to 30 days.</p>
+<p>If you cannot get into the app, write to <a href="mailto:linzstudioweb@gmail.com" dir="ltr">linzstudioweb@gmail.com</a> from the account’s email address and we will delete it within 30 days.</p>
+<h2>Links to other sites</h2>
+<p>When you open the source of a news item or an official register, you enter its site, which has its own privacy policy.</p>
+<h2>Legal basis and transfers</h2>
+<p>We process your account data to provide the service you ask for when you create it (Article 6(1)(b) GDPR). The rest is based on our legitimate interest in keeping the app working, up to date and secure, and in replying to people who write to us (Article 6(1)(f)). We do not use it for profiling and we do not sell it.</p>
+<p>If any of the services named above processes data outside the European Economic Area, it does so with the safeguards the GDPR requires, such as an adequacy decision or the European Commission’s standard contractual clauses.</p>
+<h2>Your rights</h2>
+<p>You can ask us to access your data, receive a copy, correct it, delete it, restrict its use or object to it. Write to <a href="mailto:linzstudioweb@gmail.com" dir="ltr">linzstudioweb@gmail.com</a> and we will reply within one month. If you have no account, we may not be able to tell which connections are yours.</p>
+<p>If you think we have not handled your request properly, you can complain to the Spanish Data Protection Agency at <a href="https://www.aepd.es">www.aepd.es</a>, or to the authority in your country.</p>
+<h2>Age and changes</h2>
+<p>The app is intended for adults.</p>
+<p>If we change this policy, we will publish the new version here with its date. If the change is important, we will say so in the app.</p>
+<p><a href="https://expo.dev/privacy">Expo</a>, <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia</a>, <a href="https://supabase.com/privacy">Supabase</a>, <a href="https://resend.com/legal/privacy-policy">Resend</a>, <a href="https://policies.google.com/privacy">Google</a></p>
+<footer><p>Radar Defensa is a private, independent app by Linz Studio Web. It does not represent any government or public body and has no relationship with them.</p></footer>
+</section>
+<section lang="fr" dir="ltr" data-titulo="Radar Defensa: Politique de confidentialité">
+<h1>Politique de confidentialité</h1>
+<p class="nota">Version du 27 décembre 2026.</p>
+<ul>
+<li>Vous pouvez utiliser l’application sans compte et sans nous donner aucune donnée.</li>
+<li>Si vous créez un compte, nous conservons votre adresse e-mail, votre langue et votre liste jusqu’à ce que vous le supprimiez.</li>
+<li>Il n’y a ni publicité ni outil de suivi.</li>
+<li>Le serveur n’enregistre pas les pays, entreprises ou actualités que vous consultez. Il ne garde que ce que vous ajoutez à votre liste, si vous avez un compte.</li>
+</ul>
+<h2>Qui est responsable</h2>
+<p>Le responsable du traitement des données de l’application Radar Defensa est Linz Studio Web, nom commercial de Javier Linzoain Pedraza, qui la développe et la publie à titre individuel.</p>
+<p>Pour toute question sur la confidentialité, écrivez à <a href="mailto:linzstudioweb@gmail.com" dir="ltr">linzstudioweb@gmail.com</a>.</p>
+<h2>Quelles données sont traitées</h2>
+<p>Sans compte, l’application fonctionne sans savoir qui vous êtes. Avec un compte, nous conservons ce qu’il faut pour vous connecter et retrouver votre liste sur tous vos appareils. Voici ces données et qui les traite :</p>
+<div class="dato">
+<h3>Nous, si vous créez un compte</h3>
+<p>Votre adresse e-mail, la langue de l’application, ce que vous enregistrez dans votre liste et, pour chaque connexion au compte, la date, l’adresse IP et le type d’appareil.</p>
+<p>Elles servent à vous connecter et à retrouver votre liste sur tous vos appareils. Durée : jusqu’à la suppression du compte.</p>
+</div>
+<div class="dato">
+<h3>Resend ou Google (Gmail), selon le service qui envoie les codes de connexion</h3>
+<p>Votre adresse e-mail et le message contenant le code.</p>
+<p>Elles servent à vous faire parvenir le code. Durée : 30 jours au maximum.</p>
+</div>
+<div class="dato">
+<h3>Supabase, qui héberge notre serveur à Paris</h3>
+<p>Les comptes et les listes et, pour chaque connexion au serveur, votre adresse IP, la date, l’heure et des données techniques de l’application.</p>
+<p>Elles servent à vous envoyer les actualités et les contrats, à conserver votre liste et à protéger le service. Durée : 30 jours au maximum pour les données de connexion.</p>
+</div>
+<div class="dato">
+<h3>Expo (650 Industries, Inc.), qui distribue les améliorations de l’application</h3>
+<p>Un identifiant aléatoire de l’installation, votre adresse IP, le système du téléphone et la version de l’application. Si une amélioration échoue, aussi l’erreur.</p>
+<p>Elles servent à savoir s’il existe une nouvelle version et si elle s’est bien installée. Durée : celle que fixe Expo dans sa politique de confidentialité.</p>
+</div>
+<div class="dato">
+<h3>Wikimedia Foundation, quand une actualité comporte une photo de Wikimedia Commons</h3>
+<p>Votre adresse IP et la photo téléchargée.</p>
+<p>Elles servent à vous montrer la photo. Durée : celle que fixe Wikimedia dans sa politique de confidentialité.</p>
+</div>
+<div class="dato">
+<h3>Nous, si vous nous écrivez</h3>
+<p>Votre adresse e-mail et ce que vous nous dites.</p>
+<p>Elles servent à vous répondre. Durée : le temps nécessaire pour traiter votre message.</p>
+</div>
+<h2>Ce qui est conservé sur votre téléphone</h2>
+<p>Votre liste, la langue et une copie des dernières actualités et des derniers contrats, pour que l’application s’ouvre immédiatement et fonctionne hors connexion. Si vous vous connectez, aussi la session, chiffrée. Quand vous vous déconnectez, la session et la liste de ce compte sont effacées du téléphone.</p>
+<p>Tout est effacé quand vous désinstallez l’application. Sur iPhone, le système peut conserver la session chiffrée ; si vous réinstallez l’application, elle est alors effacée. L’application n’accède ni à votre position, ni à vos contacts, photos, appareil photo ou micro.</p>
+<h2>Comment supprimer votre compte</h2>
+<p>Dans l’application, ouvrez « Plus », entrez dans « Votre compte » et touchez « Supprimer le compte ». Votre adresse e-mail, votre liste et vos sessions sont alors effacées du serveur. Elles peuvent rester dans des sauvegardes pendant 30 jours au maximum.</p>
+<p>Si vous ne pouvez pas entrer dans l’application, écrivez à <a href="mailto:linzstudioweb@gmail.com" dir="ltr">linzstudioweb@gmail.com</a> depuis l’adresse du compte et nous le supprimerons dans un délai de 30 jours.</p>
+<h2>Liens vers d’autres sites</h2>
+<p>En ouvrant la source d’une actualité ou un registre officiel, vous entrez sur son site, qui a sa propre politique de confidentialité.</p>
+<h2>Base légale et transferts</h2>
+<p>Nous traitons les données de votre compte pour fournir le service que vous demandez en le créant (article 6.1.b du RGPD). Les autres, au titre de notre intérêt légitime à ce que l’application fonctionne, soit à jour et sûre, et à répondre à ceux qui nous écrivent (article 6.1.f). Nous ne les utilisons pas pour créer des profils et ne les vendons pas.</p>
+<p>Si l’un des services cités traite des données hors de l’Espace économique européen, il le fait avec les garanties exigées par le RGPD, comme une décision d’adéquation ou les clauses contractuelles types de la Commission européenne.</p>
+<h2>Vos droits</h2>
+<p>Vous pouvez nous demander d’accéder à vos données, d’en recevoir une copie, de les corriger, de les effacer, d’en limiter l’usage ou vous y opposer. Écrivez à <a href="mailto:linzstudioweb@gmail.com" dir="ltr">linzstudioweb@gmail.com</a> et nous vous répondrons dans un délai d’un mois. Si vous n’avez pas de compte, il est possible que nous ne puissions pas savoir quelles connexions sont les vôtres.</p>
+<p>Si vous estimez que votre demande n’a pas été bien traitée, vous pouvez saisir l’autorité espagnole de protection des données, sur <a href="https://www.aepd.es">www.aepd.es</a>, ou celle de votre pays.</p>
+<h2>Âge et modifications</h2>
+<p>L’application est destinée aux adultes.</p>
+<p>Si nous modifions cette politique, nous publierons ici la nouvelle version avec sa date. Si la modification est importante, nous l’annoncerons dans l’application.</p>
+<p><a href="https://expo.dev/privacy">Expo</a>, <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia</a>, <a href="https://supabase.com/privacy">Supabase</a>, <a href="https://resend.com/legal/privacy-policy">Resend</a>, <a href="https://policies.google.com/privacy">Google</a></p>
+<footer><p>Radar Defensa est une application privée et indépendante de Linz Studio Web. Elle ne représente aucun gouvernement ni organisme public et n’a aucun lien avec eux.</p></footer>
+</section>
+<section lang="de" dir="ltr" data-titulo="Radar Defensa: Datenschutzerklärung">
+<h1>Datenschutzerklärung</h1>
+<p class="nota">Fassung vom 27. Dezember 2026.</p>
+<ul>
+<li>Sie können die App ohne Konto nutzen und ohne uns Daten zu geben.</li>
+<li>Wenn Sie ein Konto anlegen, speichern wir Ihre E-Mail-Adresse, Ihre Sprache und Ihre Liste, bis Sie es löschen.</li>
+<li>Es gibt keine Werbung und keine Tracking-Werkzeuge.</li>
+<li>Der Server speichert nicht, welche Länder, Unternehmen oder Meldungen Sie ansehen. Er speichert nur, was Sie Ihrer Liste hinzufügen, falls Sie ein Konto haben.</li>
+</ul>
+<h2>Wer verantwortlich ist</h2>
+<p>Verantwortlich für die Datenverarbeitung in der App Radar Defensa ist Linz Studio Web, der Geschäftsname von Javier Linzoain Pedraza, der sie als Privatperson entwickelt und veröffentlicht.</p>
+<p>Bei Fragen zum Datenschutz schreiben Sie an <a href="mailto:linzstudioweb@gmail.com" dir="ltr">linzstudioweb@gmail.com</a>.</p>
+<h2>Welche Daten verarbeitet werden</h2>
+<p>Ohne Konto funktioniert die App, ohne zu wissen, wer Sie sind. Mit Konto speichern wir, was nötig ist, damit Sie sich anmelden können und Ihre Liste auf allen Geräten haben. Diese Daten werden verarbeitet, und zwar von:</p>
+<div class="dato">
+<h3>Uns, wenn Sie ein Konto anlegen</h3>
+<p>Ihre E-Mail-Adresse, die Sprache der App, was Sie in Ihrer Liste speichern, und zu jeder Anmeldung Datum, IP-Adresse und Gerätetyp.</p>
+<p>Damit können Sie sich anmelden und haben Ihre Liste auf allen Geräten. Speicherdauer: bis Sie das Konto löschen.</p>
+</div>
+<div class="dato">
+<h3>Resend oder Google (Gmail), je nachdem, womit wir die Anmeldecodes senden</h3>
+<p>Ihre E-Mail-Adresse und die Nachricht mit dem Code.</p>
+<p>Das ist nötig, damit Sie den Code erhalten. Speicherdauer: höchstens 30 Tage.</p>
+</div>
+<div class="dato">
+<h3>Supabase, wo unser Server in Paris läuft</h3>
+<p>Konten und Listen sowie zu jeder Verbindung Ihre IP-Adresse, Datum, Uhrzeit und technische Daten der App.</p>
+<p>Damit erhalten Sie Meldungen und Aufträge, Ihre Liste wird gespeichert und der Dienst geschützt. Speicherdauer: höchstens 30 Tage für die Verbindungsdaten.</p>
+</div>
+<div class="dato">
+<h3>Expo (650 Industries, Inc.), das Verbesserungen der App verteilt</h3>
+<p>Eine zufällige Kennung der Installation, Ihre IP-Adresse, das System des Telefons und die Version der App. Schlägt eine Verbesserung fehl, auch der Fehler.</p>
+<p>So lässt sich feststellen, ob es eine neue Version gibt und ob sie richtig installiert wurde. Speicherdauer: wie von Expo in seiner Datenschutzerklärung festgelegt.</p>
+</div>
+<div class="dato">
+<h3>Wikimedia Foundation, wenn eine Meldung ein Foto von Wikimedia Commons enthält</h3>
+<p>Ihre IP-Adresse und welches Foto geladen wird.</p>
+<p>Das ist nötig, um Ihnen das Foto zu zeigen. Speicherdauer: wie von Wikimedia in seiner Datenschutzerklärung festgelegt.</p>
+</div>
+<div class="dato">
+<h3>Uns, wenn Sie uns schreiben</h3>
+<p>Ihre E-Mail-Adresse und was Sie uns mitteilen.</p>
+<p>Damit können wir Ihnen antworten. Speicherdauer: so lange, wie es für Ihr Anliegen nötig ist.</p>
+</div>
+<h2>Was auf Ihrem Telefon gespeichert wird</h2>
+<p>Ihre Liste, die Sprache und eine Kopie der neuesten Meldungen und Aufträge, damit die App sofort startet und ohne Verbindung funktioniert. Wenn Sie sich anmelden, auch die Sitzung, verschlüsselt. Beim Abmelden werden die Sitzung und die Liste dieses Kontos vom Telefon gelöscht.</p>
+<p>Beim Deinstallieren der App wird alles gelöscht. Auf dem iPhone kann das System die verschlüsselte Sitzung behalten; wenn Sie die App erneut installieren, wird sie dann gelöscht. Die App greift nicht auf Standort, Kontakte, Fotos, Kamera oder Mikrofon zu.</p>
+<h2>So löschen Sie Ihr Konto</h2>
+<p>Öffnen Sie in der App „Mehr“ und „Ihr Konto“ und tippen Sie auf „Konto löschen“. Ihre E-Mail-Adresse, Ihre Liste und Ihre Sitzungen werden dann sofort vom Server gelöscht. In Sicherungskopien können sie noch höchstens 30 Tage verbleiben.</p>
+<p>Wenn Sie nicht in die App kommen, schreiben Sie von der Adresse des Kontos an <a href="mailto:linzstudioweb@gmail.com" dir="ltr">linzstudioweb@gmail.com</a>, und wir löschen es innerhalb von 30 Tagen.</p>
+<h2>Links zu anderen Seiten</h2>
+<p>Wenn Sie die Quelle einer Meldung oder ein amtliches Register öffnen, gelangen Sie auf dessen Seite mit eigener Datenschutzerklärung.</p>
+<h2>Rechtsgrundlage und Übermittlung</h2>
+<p>Die Daten Ihres Kontos verarbeiten wir, um den Dienst zu erbringen, den Sie beim Anlegen anfordern (Artikel 6 Absatz 1 Buchstabe b DSGVO). Die übrigen auf Grundlage unseres berechtigten Interesses, dass die App funktioniert, aktuell und sicher ist, und daran, Anfragen zu beantworten (Artikel 6 Absatz 1 Buchstabe f). Wir erstellen damit keine Profile und verkaufen sie nicht.</p>
+<p>Wenn einer der genannten Dienste Daten außerhalb des Europäischen Wirtschaftsraums verarbeitet, geschieht das mit den von der DSGVO verlangten Garantien, etwa einem Angemessenheitsbeschluss oder den Standardvertragsklauseln der Europäischen Kommission.</p>
+<h2>Ihre Rechte</h2>
+<p>Sie können Auskunft über Ihre Daten, eine Kopie, Berichtigung, Löschung oder Einschränkung verlangen oder der Verarbeitung widersprechen. Schreiben Sie an <a href="mailto:linzstudioweb@gmail.com" dir="ltr">linzstudioweb@gmail.com</a>; wir antworten innerhalb eines Monats. Ohne Konto können wir möglicherweise nicht feststellen, welche Verbindungen Ihre sind.</p>
+<p>Wenn Sie meinen, dass wir Ihr Anliegen nicht richtig bearbeitet haben, können Sie sich bei der spanischen Datenschutzbehörde unter <a href="https://www.aepd.es">www.aepd.es</a> oder bei der Behörde Ihres Landes beschweren.</p>
+<h2>Alter und Änderungen</h2>
+<p>Die App ist für Erwachsene gedacht.</p>
+<p>Wenn wir diese Erklärung ändern, veröffentlichen wir hier die neue Fassung mit Datum. Bei wichtigen Änderungen weisen wir in der App darauf hin.</p>
+<p><a href="https://expo.dev/privacy">Expo</a>, <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia</a>, <a href="https://supabase.com/privacy">Supabase</a>, <a href="https://resend.com/legal/privacy-policy">Resend</a>, <a href="https://policies.google.com/privacy">Google</a></p>
+<footer><p>Radar Defensa ist eine private, unabhängige App von Linz Studio Web. Sie vertritt keine Regierung und keine öffentliche Stelle und steht in keiner Verbindung zu ihnen.</p></footer>
+</section>
+<section lang="ko" dir="ltr" data-titulo="Radar Defensa: 개인정보처리방침">
+<h1>개인정보처리방침</h1>
+<p class="nota">2026년 12월 27일 버전.</p>
+<ul>
+<li>계정 없이, 아무 정보도 제공하지 않고 앱을 사용할 수 있습니다.</li>
+<li>계정을 만들면 삭제할 때까지 이메일, 언어, 목록을 보관합니다.</li>
+<li>광고와 추적 도구가 없습니다.</li>
+<li>서버는 어떤 국가, 기업, 뉴스를 보는지 기록하지 않습니다. 계정이 있는 경우 목록에 추가한 항목만 저장합니다.</li>
+</ul>
+<h2>개인정보 처리 책임자</h2>
+<p>Radar Defensa 앱의 개인정보 처리 책임자는 Linz Studio Web이며, 이는 개인 자격으로 앱을 개발하고 배포하는 Javier Linzoain Pedraza의 상호입니다.</p>
+<p>개인정보에 관한 문의는 <a href="mailto:linzstudioweb@gmail.com" dir="ltr">linzstudioweb@gmail.com</a>으로 보내 주세요.</p>
+<h2>처리하는 정보</h2>
+<p>계정이 없으면 앱은 사용자가 누구인지 모르는 채로 작동합니다. 계정이 있으면 로그인하고 모든 기기에서 목록을 볼 수 있도록 필요한 정보를 보관합니다. 처리하는 정보와 처리 주체는 다음과 같습니다.</p>
+<div class="dato">
+<h3>당사, 계정을 만드는 경우</h3>
+<p>이메일 주소, 앱 언어, 목록에 저장한 항목, 로그인할 때마다의 날짜, IP 주소, 기기 종류.</p>
+<p>로그인하고 모든 기기에서 목록을 보는 데 필요합니다. 보관 기간: 계정을 삭제할 때까지.</p>
+</div>
+<div class="dato">
+<h3>Resend 또는 Google(Gmail), 로그인 코드를 보내는 서비스에 따라</h3>
+<p>이메일 주소와 코드가 담긴 메시지.</p>
+<p>코드를 전달하는 데 필요합니다. 보관 기간: 최대 30일.</p>
+</div>
+<div class="dato">
+<h3>Supabase, 파리에서 당사 서버를 호스팅</h3>
+<p>계정과 목록, 그리고 접속할 때마다의 IP 주소, 날짜, 시간, 앱의 기술 정보.</p>
+<p>뉴스와 계약을 보내고, 목록을 저장하고, 서비스를 보호하는 데 사용합니다. 보관 기간: 접속 정보는 최대 30일.</p>
+</div>
+<div class="dato">
+<h3>Expo(650 Industries, Inc.), 앱 개선 사항을 배포</h3>
+<p>설치 시 부여되는 임의 식별자, IP 주소, 휴대전화 운영체제, 앱 버전. 개선 사항 적용에 실패하면 오류 정보도 포함됩니다.</p>
+<p>새 버전이 있는지, 제대로 설치되었는지 확인하는 데 사용합니다. 보관 기간: Expo의 개인정보 처리방침에 따름.</p>
+</div>
+<div class="dato">
+<h3>Wikimedia Foundation, 뉴스에 Wikimedia Commons 사진이 있는 경우</h3>
+<p>IP 주소와 내려받는 사진.</p>
+<p>사진을 표시하는 데 필요합니다. 보관 기간: Wikimedia의 개인정보 처리방침에 따름.</p>
+</div>
+<div class="dato">
+<h3>당사, 문의를 보내는 경우</h3>
+<p>이메일 주소와 문의 내용.</p>
+<p>답변하는 데 사용합니다. 보관 기간: 문의를 처리하는 데 필요한 기간.</p>
+</div>
+<h2>휴대전화에 저장되는 정보</h2>
+<p>앱이 바로 열리고 오프라인에서도 작동하도록 목록, 언어, 최신 뉴스와 계약의 사본을 저장합니다. 로그인하면 암호화된 세션도 저장합니다. 로그아웃하면 세션과 해당 계정의 목록이 휴대전화에서 삭제됩니다.</p>
+<p>앱을 삭제하면 모든 정보가 삭제됩니다. iPhone에서는 시스템이 암호화된 세션을 보관할 수 있으며, 앱을 다시 설치하면 그때 삭제됩니다. 앱은 위치, 연락처, 사진, 카메라, 마이크에 접근하지 않습니다.</p>
+<h2>계정 삭제 방법</h2>
+<p>앱에서 ‘더보기’의 ‘내 계정’을 열고 ‘계정 삭제’를 누르세요. 이메일, 목록, 세션이 서버에서 즉시 삭제됩니다. 백업에는 최대 30일 동안 남아 있을 수 있습니다.</p>
+<p>앱에 들어갈 수 없으면 계정의 이메일 주소에서 <a href="mailto:linzstudioweb@gmail.com" dir="ltr">linzstudioweb@gmail.com</a>으로 메일을 보내 주세요. 30일 이내에 삭제해 드립니다.</p>
+<h2>다른 사이트로 연결되는 링크</h2>
+<p>뉴스의 출처나 공식 등록부를 열면 자체 개인정보 처리방침이 있는 해당 사이트로 이동합니다.</p>
+<h2>법적 근거와 국외 이전</h2>
+<p>계정 정보는 계정을 만들 때 요청한 서비스를 제공하기 위해 처리합니다(GDPR 제6조 제1항 (b)). 그 밖의 정보는 앱이 작동하고 최신 상태로 안전하게 유지되도록 하고 문의에 답변할 정당한 이익에 따라 처리합니다(제6조 제1항 (f)). 프로파일링에 사용하거나 판매하지 않습니다.</p>
+<p>위에 언급한 서비스가 유럽경제지역 밖에서 정보를 처리하는 경우, 적정성 결정이나 유럽연합 집행위원회의 표준계약조항 등 GDPR이 요구하는 보호 조치를 따릅니다.</p>
+<h2>사용자의 권리</h2>
+<p>본인의 정보에 대한 열람, 사본 제공, 정정, 삭제, 처리 제한을 요청하거나 처리에 반대할 수 있습니다. <a href="mailto:linzstudioweb@gmail.com" dir="ltr">linzstudioweb@gmail.com</a>으로 메일을 보내 주시면 한 달 이내에 답변드립니다. 계정이 없으면 어떤 접속이 본인의 것인지 확인하지 못할 수 있습니다.</p>
+<p>요청이 제대로 처리되지 않았다고 생각하면 스페인 개인정보 보호청(<a href="https://www.aepd.es">www.aepd.es</a>)이나 거주 국가의 감독 기관에 이의를 제기할 수 있습니다.</p>
+<h2>연령 및 변경</h2>
+<p>이 앱은 성인을 대상으로 합니다.</p>
+<p>방침을 변경하면 날짜와 함께 새 버전을 여기에 게시합니다. 중요한 변경은 앱에서 알려 드립니다.</p>
+<p><a href="https://expo.dev/privacy">Expo</a>, <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia</a>, <a href="https://supabase.com/privacy">Supabase</a>, <a href="https://resend.com/legal/privacy-policy">Resend</a>, <a href="https://policies.google.com/privacy">Google</a></p>
+<footer><p>Radar Defensa는 Linz Studio Web이 만든 독립적인 민간 앱입니다. 어떤 정부나 공공기관도 대표하지 않으며 아무런 관계가 없습니다.</p></footer>
+</section>
+<section lang="ar" dir="rtl" data-titulo="Radar Defensa: سياسة الخصوصية">
+<h1>سياسة الخصوصية</h1>
+<p class="nota">إصدار 27 ديسمبر 2026.</p>
+<ul>
+<li>يمكنك استخدام التطبيق من دون حساب ومن دون تزويدنا بأي بيانات.</li>
+<li>إذا أنشأت حسابًا، نحتفظ ببريدك ولغتك وقائمتك إلى أن تحذفه.</li>
+<li>لا توجد إعلانات ولا أدوات تتبّع.</li>
+<li>لا يسجّل الخادم الدول أو الشركات أو الأخبار التي تطّلع عليها. ولا يحتفظ إلا بما تضيفه إلى قائمتك إن كان لديك حساب.</li>
+</ul>
+<h2>من المسؤول</h2>
+<p>المسؤول عن معالجة البيانات في تطبيق Radar Defensa هو Linz Studio Web، وهو الاسم التجاري لـ Javier Linzoain Pedraza الذي يطوّر التطبيق وينشره بصفته الشخصية.</p>
+<p>لأي استفسار عن الخصوصية، راسلنا على <a href="mailto:linzstudioweb@gmail.com" dir="ltr">linzstudioweb@gmail.com</a>.</p>
+<h2>ما البيانات التي تُعالَج</h2>
+<p>من دون حساب، يعمل التطبيق من دون أن يعرف من أنت. ومع حساب، نحتفظ بما يلزم لتسجيل دخولك وعرض قائمتك على جميع أجهزتك. هذه هي البيانات والجهات التي تعالجها:</p>
+<div class="dato">
+<h3>نحن، إذا أنشأت حسابًا</h3>
+<p>بريدك الإلكتروني، ولغة التطبيق، وما تحفظه في قائمتك، ولكل تسجيل دخول: التاريخ وعنوان IP ونوع الجهاز.</p>
+<p>تتيح لك تسجيل الدخول وعرض قائمتك على جميع أجهزتك. مدة الاحتفاظ: إلى أن تحذف الحساب.</p>
+</div>
+<div class="dato">
+<h3>Resend أو Google (Gmail)، بحسب الخدمة التي نرسل بها رموز الدخول</h3>
+<p>بريدك الإلكتروني والرسالة التي تتضمن الرمز.</p>
+<p>لازمة ليصلك الرمز. مدة الاحتفاظ: 30 يومًا كحد أقصى.</p>
+</div>
+<div class="dato">
+<h3>Supabase، التي تستضيف خادمنا في باريس</h3>
+<p>الحسابات والقوائم، ولكل اتصال: عنوان IP والتاريخ والوقت وبيانات تقنية عن التطبيق.</p>
+<p>تُستخدم لإرسال الأخبار والعقود إليك وحفظ قائمتك وحماية الخدمة. مدة الاحتفاظ: 30 يومًا كحد أقصى لبيانات الاتصال.</p>
+</div>
+<div class="dato">
+<h3>Expo (650 Industries, Inc.)، التي توزّع تحسينات التطبيق</h3>
+<p>معرّف عشوائي للتثبيت، وعنوان IP، ونظام الهاتف، وإصدار التطبيق. وإذا فشل أحد التحسينات، فالخطأ أيضًا.</p>
+<p>تُستخدم لمعرفة ما إذا كان هناك إصدار جديد وما إذا ثُبّت بنجاح. مدة الاحتفاظ: وفق ما تحدده Expo في سياسة خصوصيتها.</p>
+</div>
+<div class="dato">
+<h3>Wikimedia Foundation، عندما يتضمن الخبر صورة من Wikimedia Commons</h3>
+<p>عنوان IP والصورة التي تُنزَّل.</p>
+<p>لازمة لعرض الصورة لك. مدة الاحتفاظ: وفق ما تحدده Wikimedia في سياسة خصوصيتها.</p>
+</div>
+<div class="dato">
+<h3>نحن، إذا راسلتنا</h3>
+<p>بريدك وما تخبرنا به.</p>
+<p>تُستخدم للرد عليك. مدة الاحتفاظ: المدة اللازمة للتعامل مع رسالتك.</p>
+</div>
+<h2>ما يُحفظ على هاتفك</h2>
+<p>قائمتك واللغة ونسخة من أحدث الأخبار والعقود، ليفتح التطبيق فورًا ويعمل من دون اتصال. وإذا سجّلت الدخول، فالجلسة أيضًا بصورة مشفّرة. وعند تسجيل الخروج تُحذف من الهاتف الجلسة وقائمة ذلك الحساب.</p>
+<p>يُحذف كل شيء عند إزالة التطبيق. وعلى iPhone قد يحتفظ النظام بالجلسة المشفّرة، وتُحذف عند إعادة تثبيت التطبيق. ولا يصل التطبيق إلى موقعك أو جهات اتصالك أو صورك أو الكاميرا أو الميكروفون.</p>
+<h2>كيف تحذف حسابك</h2>
+<p>في التطبيق، افتح «المزيد» ثم «حسابك» والمس «حذف الحساب». يُحذف عندئذ من الخادم بريدك وقائمتك وجلساتك. وقد تبقى في النسخ الاحتياطية مدة أقصاها 30 يومًا.</p>
+<p>إذا تعذّر عليك دخول التطبيق، فراسلنا على <a href="mailto:linzstudioweb@gmail.com" dir="ltr">linzstudioweb@gmail.com</a> من بريد الحساب وسنحذفه خلال 30 يومًا كحد أقصى.</p>
+<h2>روابط إلى مواقع أخرى</h2>
+<p>عند فتح مصدر خبر أو سجل رسمي تنتقل إلى موقعه، وله سياسة خصوصية خاصة به.</p>
+<h2>الأساس القانوني ونقل البيانات</h2>
+<p>نعالج بيانات حسابك لتقديم الخدمة التي تطلبها عند إنشائه (المادة 6.1.b من اللائحة العامة لحماية البيانات GDPR). أما بقية البيانات فاستنادًا إلى مصلحتنا المشروعة في أن يعمل التطبيق ويبقى محدّثًا وآمنًا وفي الرد على من يراسلنا (المادة 6.1.f). ولا نستخدمها لإنشاء ملفات تعريف ولا نبيعها.</p>
+<p>إذا عالجت أي من الخدمات المذكورة بيانات خارج المنطقة الاقتصادية الأوروبية، فإنها تفعل ذلك بالضمانات التي تشترطها اللائحة، مثل قرار الملاءمة أو البنود التعاقدية النموذجية للمفوضية الأوروبية.</p>
+<h2>حقوقك</h2>
+<p>يمكنك أن تطلب منا الاطلاع على بياناتك أو الحصول على نسخة منها أو تصحيحها أو حذفها أو تقييد استخدامها أو الاعتراض عليه. راسلنا على <a href="mailto:linzstudioweb@gmail.com" dir="ltr">linzstudioweb@gmail.com</a> وسنرد خلال شهر كحد أقصى. وإذا لم يكن لديك حساب، فقد لا نتمكن من معرفة الاتصالات الخاصة بك.</p>
+<p>إذا رأيت أننا لم نعالج طلبك كما ينبغي، فيمكنك تقديم شكوى إلى الوكالة الإسبانية لحماية البيانات على <a href="https://www.aepd.es">www.aepd.es</a> أو إلى السلطة المختصة في بلدك.</p>
+<h2>العمر والتغييرات</h2>
+<p>التطبيق موجّه للبالغين.</p>
+<p>إذا غيّرنا هذه السياسة، فسننشر هنا النسخة الجديدة مع تاريخها. وإذا كان التغيير مهمًا، فسننبّه إليه في التطبيق.</p>
+<p><a href="https://expo.dev/privacy">Expo</a>, <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia</a>, <a href="https://supabase.com/privacy">Supabase</a>, <a href="https://resend.com/legal/privacy-policy">Resend</a>, <a href="https://policies.google.com/privacy">Google</a></p>
+<footer><p>Radar Defensa تطبيق خاص ومستقل من Linz Studio Web. لا يمثّل أي حكومة أو جهة عامة ولا تربطه بها أي علاقة.</p></footer>
+</section>
+</div>
+<script>
+const ids=["es","en","fr","de","ko","ar"];
+function ver(){
+  const pedido=location.hash.slice(1);
+  const mio=(navigator.languages||[navigator.language]).map(x=>String(x).slice(0,2)).find(x=>ids.includes(x));
+  const i=ids.includes(pedido)?pedido:mio||'en';
+  for(const s of document.querySelectorAll('section'))s.classList.toggle('si',s.lang===i);
+  for(const a of document.querySelectorAll('nav a'))a.hash==='#'+i?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current');
+  document.documentElement.lang=i;
+  document.title=document.querySelector('section.si').dataset.titulo;
+}
+addEventListener('hashchange',()=>{ver();scrollTo(0,0)});ver();</script>
 </body>
 </html>
